@@ -4,10 +4,13 @@ Production-grade web data extraction Actors on the [Apify Store](https://apify.c
 
 ---
 
-## Live Public Actor Catalog (9 Store Actors)
+## Live Public Actor Catalog (12 Store Actors)
 
 | Actor | Target Source | Architecture | Key Extracted Data | Store URL |
 | :--- | :--- | :--- | :--- | :--- |
+| **SEC EDGAR Filings & XBRL Scraper** | Official `sec.gov` Submissions, EFTS & XBRL | Zero-Browser JSON API | 10-K/10-Q/8-K/S-1/Form 4 filings, full-text EFTS search & audited revenue/net income/assets/cash/EPS | [View Actor](https://apify.com/hengen/sec-edgar-filings-scraper) |
+| **Apple Podcasts & RSS Episodes Scraper** | Official iTunes API + Marketing Tools + RSS XML | Async JSON + 4 MB Streaming XML | Podcast search, country Top Charts, audio MP3/M4A URLs, durations, release dates & show notes (zero-PII) | [View Actor](https://apify.com/hengen/apple-podcasts-scraper) |
+| **Google Play Store & Reviews Scraper** | Google Play SSR + `batchexecute` `oCPfdb` RPC | Zero-Browser SSR + RPC | Apps, real installs (`realInstalls`), 5-star histograms, IAP tiers & paginated zero-PII reviews | [View Actor](https://apify.com/hengen/google-play-store-scraper) |
 | **Apple App Store & Reviews Scraper** | Official iTunes API + App Store SSR | Async JSON + SSR | Apps, Top Charts, 5-star histograms, IAP tiers, privacy labels, zero-PII reviews | [View Actor](https://apify.com/hengen/apple-app-store-scraper) |
 | **Y Combinator (YC) Companies Scraper** | YC-OSS + Official API v0.1 + SSR | Zero-Browser JSON + SSR | 6,400+ YC companies by batch/industry/tag, team size, hiring flag, socials, jobs & public founders | [View Actor](https://apify.com/hengen/yc-companies-scraper) |
 | **Shopify App Store Scraper** | `apps.shopify.com` | Turbo Frame SSR HTTP | Apps, pricing plans, Built for Shopify, ratings, merchant reviews & replies | [View Actor](https://apify.com/hengen/shopify-app-store-scraper) |
@@ -79,7 +82,7 @@ Point Apify's official MCP server (`@apify/actors-mcp-server`) at any subset of 
         "-y",
         "@apify/actors-mcp-server",
         "--actors",
-        "hengen/apple-app-store-scraper,hengen/yc-companies-scraper,hengen/shopify-app-store-scraper,hengen/ats-jobs-scraper,hengen/firefox-addons-scraper,hengen/chrome-web-store-scraper,hengen/wordpress-plugins-scraper"
+        "hengen/sec-edgar-filings-scraper,hengen/apple-podcasts-scraper,hengen/google-play-store-scraper,hengen/apple-app-store-scraper,hengen/yc-companies-scraper,hengen/shopify-app-store-scraper,hengen/ats-jobs-scraper,hengen/firefox-addons-scraper,hengen/chrome-web-store-scraper,hengen/wordpress-plugins-scraper"
       ],
       "env": {
         "APIFY_TOKEN": "<YOUR_APIFY_TOKEN>"
