@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "apify-lean-data": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@apify/actors-mcp-server",
+        "--actors",
+        "hengen/sec-edgar-filings-scraper,hengen/apple-podcasts-scraper,hengen/shopify-app-store-scraper,hengen/ats-jobs-scraper,hengen/yc-companies-scraper"
+      ],
+      "env": {
+        "APIFY_TOKEN": "<YOUR_APIFY_TOKEN>"
+      }
+    }
+  }
+}
